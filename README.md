@@ -1,5 +1,7 @@
 # Where to license a new digital bank: a jurisdiction comparison
 
+> A learning project, built in October–November 2026 with Claude Code. Simplified; not professional advice.
+
 A transparent, source-backed tool that compares five euro-area countries as a home for a **new deposit-funded digital consumer lender** with a team based in Riga: Lithuania, Latvia, Ireland, the Netherlands and Estonia.
 
 Each country gets a score from 1 to 5 on ten weighted criteria. Each score comes with a written rationale, source links and a check date. The tool then asks how much the answer depends on the weights and on the scores. It does this with 5,000 random weight sets, 5,000 draws in which every score moves by up to one point, and by finding the weight at which each criterion would change the winner.
